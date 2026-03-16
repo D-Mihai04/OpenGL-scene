@@ -1,0 +1,16 @@
+# Visual Studio Build Output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.aps
+*.ncb
+*.user
+.vs/
+
+# Git LFS (Don't ignore the attributes file!)
+!.gitattributes
